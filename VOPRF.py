@@ -8,7 +8,7 @@ from cryptography.exceptions import InvalidSignature
 import struct
 
 
-# Helper: Hash-to-Scalar
+# Hash-to-Scalar
 def hash_to_scalar(data: bytes, curve: ec.EllipticCurve) -> int:
     """Hash arbitrary bytes into a scalar in the range [0, order-1]"""
     order = curve.order
@@ -16,7 +16,7 @@ def hash_to_scalar(data: bytes, curve: ec.EllipticCurve) -> int:
     h = hashlib.shake_256(data).digest(hash_len)
     return int.from_bytes(h, 'big') % order
 
-# Helper: Hash-to-Group
+# Hash-to-Group
 def hash_to_curve(data: bytes, curve: ec.EllipticCurve) -> ec.EllipticCurvePublicKey:
     """Hash arbitrary bytes to an elliptic curve point (simplified try-and-increment)"""
     backend = default_backend()
