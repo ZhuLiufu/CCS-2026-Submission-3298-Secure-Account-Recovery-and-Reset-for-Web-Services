@@ -1,1 +1,1 @@
-# CCS-2026-Submission-3298-Secure-Account-Recovery-and-Reset-for-Web-Services
+#Secure-Account-Recovery-and-Reset-Protocol-for-Web-Services
